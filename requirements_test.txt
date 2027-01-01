@@ -3,6 +3,6 @@ pytest-homeassistant-custom-component==0.13.367
 # The panel depends on the frontend integration; this is the version 2026.9.4 pins.
 home-assistant-frontend==20260826.7
 # Property-based tests of the alert engine.
-hypothesis==6.168.4
+hypothesis==6.179.0
 # Match the Bluetooth API used by this Home Assistant test harness.
 habluetooth==6.26.11
