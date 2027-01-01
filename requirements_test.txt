@@ -4,3 +4,4 @@ pytest-homeassistant-custom-component==0.13.367
 home-assistant-frontend==20260826.7
 # Property-based tests of the alert engine.
 hypothesis==6.168.4
+habluetooth==6.26.11
