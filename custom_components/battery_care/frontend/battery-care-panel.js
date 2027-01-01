@@ -1,5 +1,5 @@
 /*! Battery Care panel. Licenses of bundled dependencies: battery-care-panel.licenses.txt */
-//#region node_modules/@mdi/js/mdi.js
+// node_modules/@mdi/js/mdi.js
 var e = "M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", t = "M16,18H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", n = "M16,17H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", r = "M16,15H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", i = "M16,14H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", a = "M16,13H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", o = "M16,12H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", s = "M16,10H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", c = "M16,9H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", l = "M16,8H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", u = "M14 20H6V6H14M14.67 4H13V2H7V4H5.33C4.6 4 4 4.6 4 5.33V20.67C4 21.4 4.6 22 5.33 22H14.67C15.4 22 16 21.4 16 20.67V5.33C16 4.6 15.4 4 14.67 4M21 7H19V13H21V8M21 15H19V17H21V15Z", d = "M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.66C6,21.4 6.6,22 7.33,22H16.66C17.4,22 18,21.4 18,20.67V5.33C18,4.6 17.4,4 16.67,4M11,20V14.5H9L13,7V12.5H15", f = "M16 20H8V6H16M16.67 4H15V2H9V4H7.33C6.6 4 6 4.6 6 5.33V20.67C6 21.4 6.6 22 7.33 22H16.67C17.41 22 18 21.41 18 20.67V5.33C18 4.6 17.4 4 16.67 4M15 16H9V19H15V16", p = "M16,20H8V6H16M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.67C6,21.4 6.6,22 7.33,22H16.67A1.33,1.33 0 0,0 18,20.67V5.33C18,4.6 17.4,4 16.67,4Z", m = "M15.07,12.25L14.17,13.17C13.63,13.71 13.25,14.18 13.09,15H11.05C11.16,14.1 11.56,13.28 12.17,12.67L13.41,11.41C13.78,11.05 14,10.55 14,10C14,8.89 13.1,8 12,8A2,2 0 0,0 10,10H8A4,4 0 0,1 12,6A4,4 0 0,1 16,10C16,10.88 15.64,11.68 15.07,12.25M13,19H11V17H13M16.67,4H15V2H9V4H7.33A1.33,1.33 0 0,0 6,5.33V20.66C6,21.4 6.6,22 7.33,22H16.67C17.4,22 18,21.4 18,20.66V5.33C18,4.59 17.4,4 16.67,4Z", ee = "M22.11,21.46L2.39,1.73L1.11,3L5.83,7.72C5.29,8.73 5,9.86 5,11V17L3,19V20H18.11L20.84,22.73L22.11,21.46M7,18V11C7,10.39 7.11,9.79 7.34,9.23L16.11,18H7M10,21H14A2,2 0 0,1 12,23A2,2 0 0,1 10,21M8.29,5.09C8.82,4.75 9.4,4.5 10,4.29C10,4.19 10,4.1 10,4A2,2 0 0,1 12,2A2,2 0 0,1 14,4C14,4.1 14,4.19 14,4.29C16.97,5.17 19,7.9 19,11V15.8L17,13.8V11A5,5 0 0,0 12,6C11.22,6 10.45,6.2 9.76,6.56L8.29,5.09Z", te = "M11 7V13L16.2 16.1L17 14.9L12.5 12.2V7H11M20 12V18H22V12H20M20 20V22H22V20H20M18 20C16.3 21.3 14.3 22 12 22C6.5 22 2 17.5 2 12S6.5 2 12 2C16.8 2 20.9 5.4 21.8 10H19.7C18.8 6.6 15.7 4 12 4C7.6 4 4 7.6 4 12S7.6 20 12 20C14.4 20 16.5 18.9 18 17.3V20Z", ne = "M4,1C2.89,1 2,1.89 2,3V7C2,8.11 2.89,9 4,9H1V11H13V9H10C11.11,9 12,8.11 12,7V3C12,1.89 11.11,1 10,1H4M4,3H10V7H4V3M14,13C12.89,13 12,13.89 12,15V19C12,20.11 12.89,21 14,21H11V23H23V21H20C21.11,21 22,20.11 22,19V15C22,13.89 21.11,13 20,13H14M3.88,13.46L2.46,14.88L4.59,17L2.46,19.12L3.88,20.54L6,18.41L8.12,20.54L9.54,19.12L7.41,17L9.54,14.88L8.12,13.46L6,15.59L3.88,13.46M14,15H20V19H14V15Z", h = globalThis, re = h.ShadowRoot && (h.ShadyCSS === void 0 || h.ShadyCSS.nativeShadow) && "adoptedStyleSheets" in Document.prototype && "replace" in CSSStyleSheet.prototype, ie = Symbol(), ae = /* @__PURE__ */ new WeakMap(), oe = class {
 	constructor(e, t, n) {
 		if (this._$cssResult$ = !0, n !== ie) throw Error("CSSResult is not constructable. Use `unsafeCSS` or `css` instead.");
@@ -253,8 +253,7 @@ var y = class extends HTMLElement {
 	firstUpdated(e) {}
 };
 y.elementStyles = [], y.shadowRootOptions = { mode: "open" }, y[v("elementProperties")] = /* @__PURE__ */ new Map(), y[v("finalized")] = /* @__PURE__ */ new Map(), ve?.({ ReactiveElement: y }), (_.reactiveElementVersions ??= []).push("2.1.2");
-//#endregion
-//#region node_modules/lit-html/lit-html.js
+// node_modules/lit-html/lit-html.js
 var b = globalThis, Se = (e) => e, x = b.trustedTypes, Ce = x ? x.createPolicy("lit-html", { createHTML: (e) => e }) : void 0, S = "$lit$", C = `lit$${Math.random().toFixed(9).slice(2)}$`, we = "?" + C, Te = `<${we}>`, w = document, T = () => w.createComment(""), E = (e) => e === null || typeof e != "object" && typeof e != "function", Ee = Array.isArray, De = (e) => Ee(e) || typeof e?.[Symbol.iterator] == "function", D = "[ 	\n\f\r]", O = /<(?:(!--|\/[^a-zA-Z])|(\/?[a-zA-Z][^>\s]*)|(\/?$))/g, Oe = /-->/g, ke = />/g, k = RegExp(`>|${D}(?:([^\\s"'>=/]+)(${D}*=${D}*(?:[^ \t\n\f\r"'\`<>=]|("|')|))|$)`, "g"), Ae = /'/g, je = /"/g, Me = /^(?:script|style|textarea|title)$/i, A = ((e) => (t, ...n) => ({
 	_$litType$: e,
 	strings: t,
@@ -561,15 +560,7 @@ var Ge = [
 		}
 	}
 	receive(e) {
-		if (e.api !== 1) {
-			this.stop(), this.onStatus("outdated");
-			return;
-		}
-		if (e.type === "closed") {
-			this.release(), this.onStatus("unavailable"), this.retry();
-			return;
-		}
-		this.attempts = 0, this.onStatus("live"), this.onMessage(e);
+		e.api === 1 ? e.type === "closed" ? (this.release(), this.onStatus("unavailable"), this.retry()) : (this.attempts = 0, this.onStatus("live"), this.onMessage(e)) : (this.stop(), this.onStatus("outdated"));
 	}
 	release() {
 		let e = this.unsubscribe;
@@ -648,8 +639,7 @@ var Ge = [
 		return et(e), t;
 	}
 });
-//#endregion
-//#region src/format.ts
+// src/format.ts
 function rt(e) {
 	try {
 		return Intl.getCanonicalLocales(e)[0] ?? "en";
@@ -692,8 +682,7 @@ function ct(e, t, n = Date.now()) {
 	for (let [e, t] of st) if (Math.abs(r) >= t) return i.format(Math.round(r / t), e);
 	return i.format(0, "second");
 }
-//#endregion
-//#region src/i18n.ts
+// src/i18n.ts
 var K = {
 	en: {
 		panel: {
@@ -1111,8 +1100,7 @@ function J(e, t, n) {
 		return typeof i == "number" ? new Intl.NumberFormat(e).format(i) : String(i);
 	});
 }
-//#endregion
-//#region src/styles.ts
+// src/styles.ts
 var mt = g`
   :host {
     --bc-radius: var(--ha-card-border-radius, 12px);
@@ -1375,11 +1363,7 @@ var vt = class extends z {
           ?disabled=${!this.admin}
           @change=${(t) => {
 			let r = t.target, i = _t(r.value);
-			if (i === void 0) {
-				r.value = gt(n[e]);
-				return;
-			}
-			this.updateSettings({ [e]: i });
+			i === void 0 ? r.value = gt(n[e]) : this.updateSettings({ [e]: i });
 		}}
         />
       </label>`;
@@ -1530,11 +1514,7 @@ var vt = class extends z {
           ?disabled=${!this.admin}
           @change=${(e) => {
 			let n = e.target, i = Number(n.value);
-			if (n.value === "" || !Number.isInteger(i)) {
-				n.value = String(t);
-				return;
-			}
-			r(i);
+			n.value === "" || !Number.isInteger(i) ? n.value = String(t) : r(i);
 		}}
         />
         ${i ? A`<span class="unit secondary">${i}</span>` : M}
@@ -1631,8 +1611,7 @@ Y = vt, Y.properties = {
         }
       }
     `], customElements.get("battery-care-settings") || customElements.define("battery-care-settings", vt);
-//#endregion
-//#region src/status.ts
+// src/status.ts
 var yt = [
 	p,
 	t,
@@ -1673,8 +1652,7 @@ function Z(e) {
     <path d=${e}></path>
   </svg>`;
 }
-//#endregion
-//#region src/device-sheet.ts
+// src/device-sheet.ts
 var wt, Tt = [
 	"replaceable",
 	"rechargeable",
@@ -2180,8 +2158,7 @@ wt = Ot, wt.properties = {
         font-size: 12px;
       }
     `], customElements.get("battery-care-device-sheet") || customElements.define("battery-care-device-sheet", Ot);
-//#endregion
-//#region src/router.ts
+// src/router.ts
 function kt(e, t) {
 	let n = e.split("/").find((e) => e !== "") ?? "", r = new URLSearchParams(t).get("device");
 	return {
@@ -2209,8 +2186,7 @@ function Nt(e) {
 function Pt(e, t) {
 	e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (e.preventDefault(), Mt(t));
 }
-//#endregion
-//#region node_modules/lit-html/directives/repeat.js
+// node_modules/lit-html/directives/repeat.js
 var Ft = (e, t, n) => {
 	let r = /* @__PURE__ */ new Map();
 	for (let i = t; i <= n; i++) r.set(e[i], i);
@@ -2383,8 +2359,7 @@ function Yt(e) {
     </ul>
   </section>`;
 }
-//#endregion
-//#region src/battery-care-panel.ts
+// src/battery-care-panel.ts
 var Xt, Zt = "/battery-care";
 function Qt(e, t) {
 	return e?.connection !== t?.connection || e?.language !== t?.language || e?.locale?.language !== t?.locale?.language || e?.dockedSidebar !== t?.dockedSidebar || e?.kioskMode !== t?.kioskMode;
@@ -2753,5 +2728,4 @@ Xt = $t, Xt.properties = {
         container-type: inline-size;
       }
     `], customElements.get("battery-care-panel") || customElements.define("battery-care-panel", $t);
-//#endregion
 export { $t as BatteryCarePanel };
